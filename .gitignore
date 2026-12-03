@@ -1,0 +1,20 @@
+# Eseguibili e file generati dalla compilazione
+Default/
+Debug/
+Release/
+bin/
+build/
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.d
+
+# Workspace Eclipse
+.metadata/
+.settings/
+
+# File di sistema
+.DS_Store
+Thumbs.db

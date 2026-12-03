@@ -1,0 +1,10 @@
+# file generati dalla compilazione di Eclipse
+Default/
+Debug/
+Release/
+*.o
+*.exe
+
+# impostazioni locali di Eclipse
+.metadata/
+.settings/
